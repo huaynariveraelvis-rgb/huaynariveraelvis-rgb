@@ -144,24 +144,16 @@ el edge con estado autoritativo — websockets bien hechos.
 
 ---
 
-## `$ ./estadisticas.sh`
+## `$ ./actividad.sh`
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=huaynariveraelvis-rgb&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&title_color=00ff7f&icon_color=00bfff&text_color=c9d1d9&bg_color=0b0f14" alt="stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=huaynariveraelvis-rgb&layout=compact&hide_border=true&langs_count=8&title_color=00ff7f&text_color=c9d1d9&bg_color=0b0f14" alt="langs"/>
+<img src="https://img.shields.io/github/followers/huaynariveraelvis-rgb?style=for-the-badge&labelColor=0b0f14&color=00ff7f&logo=github&logoColor=white" alt="seguidores"/>
+<img src="https://img.shields.io/github/stars/huaynariveraelvis-rgb?style=for-the-badge&labelColor=0b0f14&color=00bfff&logo=github&logoColor=white" alt="estrellas"/>
 
-<br/>
+<br/><br/>
 
-<img src="https://streak-stats.demolab.com/?user=huaynariveraelvis-rgb&hide_border=true&background=0b0f14&stroke=00bfff&ring=00ff7f&fire=00ff7f&currStreakLabel=00ff7f&sideNums=c9d1d9&currStreakNum=c9d1d9&dates=8b949e&sideLabels=c9d1d9" alt="streak"/>
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=huaynariveraelvis-rgb&theme=matrix&no-frame=true&no-bg=true&margin-w=6&column=7" alt="trophies"/>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=huaynariveraelvis-rgb&bg_color=0b0f14&color=00ff7f&line=00bfff&point=ffffff&area=true&hide_border=true" width="98%" alt="activity"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=huaynariveraelvis-rgb&bg_color=0b0f14&color=00ff7f&line=00bfff&point=ffffff&area=true&hide_border=true" width="98%" alt="actividad"/>
 
 </div>
 
