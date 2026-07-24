@@ -127,8 +127,6 @@ the edge with authoritative state — websockets done right.
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin"/></a>
 <a href="mailto:huaynariveraelvisalberto@gmail.com">
 <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="email"/></a>
-<a href="https://huaynariveraelvis-rgb.github.io">
-<img src="https://img.shields.io/badge/Portfolio-00ff7f?style=for-the-badge&logo=vercel&logoColor=black" alt="portfolio"/></a>
 
 <br/><br/>
 
